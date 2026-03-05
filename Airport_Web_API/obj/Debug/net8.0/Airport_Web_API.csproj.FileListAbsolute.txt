@@ -1,0 +1,7 @@
+/Users/tue/Desktop/Systemintegration/SIN Lektioner/Lektion 07./SIN_miniProjekt/Airport_Web_API/obj/Debug/net8.0/Airport_Web_API.csproj.AssemblyReference.cache
+/Users/tue/Desktop/Systemintegration/SIN Lektioner/Lektion 07./SIN_miniProjekt/Airport_Web_API/obj/Debug/net8.0/rpswa.dswa.cache.json
+/Users/tue/Desktop/Systemintegration/SIN Lektioner/Lektion 07./SIN_miniProjekt/Airport_Web_API/obj/Debug/net8.0/Airport_Web_API.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tue/Desktop/Systemintegration/SIN Lektioner/Lektion 07./SIN_miniProjekt/Airport_Web_API/obj/Debug/net8.0/Airport_Web_API.AssemblyInfoInputs.cache
+/Users/tue/Desktop/Systemintegration/SIN Lektioner/Lektion 07./SIN_miniProjekt/Airport_Web_API/obj/Debug/net8.0/Airport_Web_API.AssemblyInfo.cs
+/Users/tue/Desktop/Systemintegration/SIN Lektioner/Lektion 07./SIN_miniProjekt/Airport_Web_API/obj/Debug/net8.0/Airport_Web_API.csproj.CoreCompileInputs.cache
+/Users/tue/Desktop/Systemintegration/SIN Lektioner/Lektion 07./SIN_miniProjekt/Airport_Web_API/obj/Debug/net8.0/Airport_Web_API.MvcApplicationPartsAssemblyInfo.cache
