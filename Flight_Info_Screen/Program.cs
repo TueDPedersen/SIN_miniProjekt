@@ -50,6 +50,13 @@ class Program
 
             if (flight != null)
             {
+                // Find ud af om flyet allerede findes i listen (baseret på FlightNumber)
+                var existingFlight = _flights.FirstOrDefault(f => f.FlightNumber == flight.FlightNumber);
+                if (existingFlight != null)
+                {
+                    _flights.Remove(existingFlight);
+                }
+                
                 _flights.Add(flight);
 
                 Console.Clear();

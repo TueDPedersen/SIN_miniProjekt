@@ -21,7 +21,7 @@ public class Flights_Controller : ControllerBase
     [ProducesResponseType(typeof(Flight), 201)]
     [ProducesResponseType(400)]
     [ProducesResponseType(409)]
-    public async Task<ActionResult<Flight>> createFlight([FromBody] Flight flight)
+    public async Task<ActionResult<Flight>> CreateFlight([FromBody] Flight flight)
     {
         if (flight == null)
         {
@@ -42,7 +42,7 @@ public class Flights_Controller : ControllerBase
     [ProducesResponseType(200)]
     [ProducesResponseType(400)]
     [ProducesResponseType(404)]
-    public async Task<ActionResult<Flight>> updateFlight(String flightNumber, [FromBody] Flight flight)
+    public async Task<ActionResult<Flight>> UpdateFlight(String flightNumber, [FromBody] Flight flight)
     {
         if (flightNumber != flight.FlightNumber)
         {
@@ -62,7 +62,7 @@ public class Flights_Controller : ControllerBase
     [HttpDelete("{flightNumber}")]
     [ProducesResponseType(200)]
     [ProducesResponseType(404)]
-    public async Task<ActionResult> deleteFlight(String flightNumber)
+    public async Task<ActionResult> DeleteFlight(String flightNumber)
     {
         var result = await flightService.removeFlight(flightNumber);
         if (result == false)
